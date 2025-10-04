@@ -4,3 +4,9 @@ footer{
   justify-content: space-between;
   align-items: center;
 }
+
+footer nav{
+  justify-content: space-around;
+  display: flex;
+  gap: 6rem;
+}

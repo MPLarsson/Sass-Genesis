@@ -1,0 +1,27 @@
+.detail_list {
+    max-width: 335px;
+    max-height: 381px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(1fr, 6);
+}
+
+.list_items {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(151, 151, 151, 0.3);
+    font-family: Mulish;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.list_text_second {
+    margin-right: 30px;
+}
+
+.list_text_first {
+    opacity: 0.3;
+}

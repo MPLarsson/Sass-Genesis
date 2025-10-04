@@ -1,0 +1,21 @@
+@import 'header';
+@import 'body';
+@import 'footer';
+@import 'text_card';
+@import 'title_section';
+@import 'detail_list';
+
+.image_container {
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+    margin-bottom: 6rem;
+}
+
+.image_container img {
+    width: 100%;
+}
+
+.img_row {
+    gap: 2rem;
+}
