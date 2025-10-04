@@ -1,0 +1,49 @@
+.main {
+  margin-top: 3rem;
+  color: #111111;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 60px;
+  word-wrap: break-word;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+h3 {
+  color: #4A4FF2;
+  font-size: 22px;
+  font-family: Mulish;
+  font-weight: 700;
+}
+
+.shootingStars {
+  height: 100%;
+  max-width: 635px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.gray_rectangle{
+  opacity: 0.60;
+  height: 2px;
+  width: 30px;
+  background-color: #111111;
+}
+
+.designProgress{
+  opacity: 0.60;
+  height: 251px;
+  width: 100%;
+  max-width: 635px;
+  color: #111111;
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 400;
+  word-wrap: break-word;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  flex-direction: column;
+}

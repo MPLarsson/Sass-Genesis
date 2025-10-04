@@ -1,0 +1,21 @@
+.image_grid img {
+  margin-bottom: 20px;
+}
+
+.image_container{
+  width: 100%;
+  margin-top: 144px;
+  box-sizing: border-box;
+/*   display: flex;
+  justify-content: flex-start; */
+}
+
+.image_grid {
+  column-count: 3;
+  column-gap: 20px;
+}
+
+.image_grid img {
+  width: 100%;
+  display: block;
+}
